@@ -1,0 +1,18 @@
+repo: https://github.com/MJbae/awesome-novel-studio
+commit: bb72065
+license: Apache-2.0 (LICENSE kept, NOTICE added)
+version: 1.1.0
+
+Mapping:
+  skills/<cmd>/SKILL.md          -> references/workflows/<cmd>.md
+  skills/<cmd>/references/*      -> references/workflows/<cmd>/*
+  agents/<agent>.md              -> references/agents/<agent>.md
+  README_KO.md                   -> references/README_KO.md
+
+Changed (all): plugin-root variable -> $SKILL_ROOT ; sub-skill/agent paths renamed.
+Changed (orchestration): named-agent calls/background flag -> delegate_task; agent teams (team creation + peer messaging) -> orchestrator-relayed rounds through files
+  (design-big.md, design-small.md, polish.md, rewrite.md, create.md, propose.md);
+  agents/{character-architect,concept-builder,plot-hook-engineer,domain-researcher}.md: team protocol -> 'downstream handoff summary' section;
+  agents/{episode-creator,quality-verifier,revision-executor,episode-architect}.md: Grep/Edit/Bash/Glob tool names -> search_files/patch/terminal.
+Craft rules (AITONE, TRANS, BANNED, VOICE, SILENCE, ALIVE, 12-axes, character DNA ...) untouched.
+Deleted (not runnable in Hermes): index.html, .claude-plugin/, .claude/settings.json, .gitignore, .nojekyll, README.md (English marketing).

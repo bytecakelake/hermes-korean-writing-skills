@@ -1,0 +1,20 @@
+Upstream: https://github.com/JellyBrick/korean-prose-skill
+Commit:   8d77a12 (cloned 2026-12-09)
+License:  Apache-2.0 (LICENSE kept)
+
+Modified for Hermes Agent by BCL (bytecakelake), 2026-12-09: paths, tool invocations, agent orchestration.
+
+Kept verbatim:
+  references/style.md
+
+Changed:
+  SKILL.md  - Hermes frontmatter and notes; Claude/Codex tool wording mapped to Hermes tools
+              (search_files, read_file, patch, terminal); Gemini drafting step replaced by
+              direct drafting by the Hermes agent; added Pitfalls/Verification sections.
+
+Removed (not used in Hermes port):
+  scripts/prose.ts        - external Gemini/OpenRouter/Antigravity drafting client
+                            (needs API key/CLI login; the Hermes agent drafts directly).
+                            Restore from upstream if an external draft model is wanted.
+  agents/openai.yaml      - Codex UI metadata.
+  README.md, .gitignore   - repo files.

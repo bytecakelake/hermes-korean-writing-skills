@@ -1,0 +1,24 @@
+Source: https://github.com/epoko77-ai/im-not-ai  (skill: skills/humanize-korean, v2.4.8, MIT)
+Commit: 382d899
+Ported for Hermes Agent by BCL (bytecakelake), 2026-12-09.
+
+Changed:
+- SKILL.md: new frontmatter (Hermes convention), English "Hermes notes" header; fixed container
+  SKILL_ROOT replaces ${CLAUDE_SKILL_DIR}/${SKILL_ROOT} derivation; Glob -> search_files / ls for run_id
+  sequencing; Agent calls -> delegate_task with role files references/roles/*.md (orchestrator may do the
+  work itself if delegate_task is unavailable); folded skills/humanize, humanize-scan, humanize-redo into
+  trigger phrases + "스캔 모드"/"재실행 모드" sections (Korean text verbatim, /slash names kept as aliases only);
+  removed web-service-spec link and the Claude-agent-location paragraph.
+- Everything else (references/*.md, lexicon.json, baseline*.json, metrics*.py, scripts/*.py) is verbatim.
+
+Added from repo root scripts/ (upstream install.sh RUNTIME_SCRIPTS, unmodified): prepare_monolith_input.py,
+reassemble_chunks.py, verify_change_rate.py, verify_gates.py, restore_modality.py, strip_injected_commas.py,
+sanitize_text.py, checks.py, console.py, lexical_layer.py. They fall back to sibling ../references/.
+
+Dropped (not needed at runtime): skills/humanize, humanize-scan, humanize-redo SKILL.md files (folded in);
+references/web-service-spec.md; scripts build_calibration/build_diagnosis_rules/build_quick_rules,
+build_social_preview_v2*, make_thumbnail, check_commit_lexicon_ids, commit_msg_lint, corruption_engine,
+eval_baseline, eval_compare; agents/ (incl. maintainer korean-ai-tell-taxonomist) and dev/agents; install.sh,
+uninstall.sh, update.sh; plugin.json, gemini-extension.json; codex/ and copilot/ copies; extras, tests, docs, assets.
+Kept but build-only: references/quick-rules.{header,footer}.md (generators dropped; do not edit quick-rules.md).
+Note: upstream roles/*.md are the compact role prompts; the longer agents/humanize-*.md were not ported.

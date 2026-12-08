@@ -1,0 +1,4 @@
+awesome-novel-studio (novel-studio) — Copyright MJbae, licensed under Apache-2.0 (see LICENSE).
+Upstream: https://github.com/MJbae/awesome-novel-studio @ bb72065
+
+Modified for Hermes Agent by BCL (bytecakelake), 2026-12-09: paths, tool invocations, agent orchestration.

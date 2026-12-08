@@ -1,0 +1,3 @@
+korean-prose (Hermes port)
+Original work: Copyright JellyBrick, https://github.com/JellyBrick/korean-prose-skill, licensed under the Apache License 2.0.
+Modified for Hermes Agent by BCL (bytecakelake), 2026-12-09: paths, tool invocations, agent orchestration.
