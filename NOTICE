@@ -1,7 +1,8 @@
 hermes-korean-writing-skills
 Copyright 2026 Lee Jonghyun (bytecakelake)
 
-This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Licensed under the Apache License, Version 2.0 (see LICENSE), except where a skill
+directory carries its own LICENSE file (for example skills/humanize-korean, MIT).
 
-Skills ported from third-party projects keep their own notices in
-skills/<name>/NOTICE or PORTED-FROM, and those original copyrights remain with their authors.
+Skills ported from third-party projects keep their own notices in skills/<name>/NOTICE
+or PORTED-FROM; the original copyrights remain with their authors.
