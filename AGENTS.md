@@ -4,6 +4,8 @@
 
 Three Korean writing skills for Hermes Agent under `skills/`, ported from third-party projects. Start with [README.md](README.md).
 
+Project documents are written in Korean.
+
 ## Build and test
 
 There is no build or automated test suite. Verify a change by running the affected skill.
